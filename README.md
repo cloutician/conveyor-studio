@@ -6,6 +6,20 @@ An interactive modular conveyor simulator built in Unity for the VACAC Graduate 
 
 Choose from the supplied Generic, Short and Incline conveyors, assemble a continuous line with magnetic snapping, and transport boxes and cans using rigid-body physics. A separate 3D control box provides speed control, synchronisation, Start and a latched emergency stop.
 
+## Video demonstrations
+
+### Conveyor Studio
+
+Assemble and run a conveyor line, with magnetic placement, product physics and integrated controls.
+
+https://github.com/user-attachments/assets/b2f0f515-10ee-4344-8b6c-71045914df0c
+
+### Control box
+
+Explore the interactive 3D control-box inspector, including the speed dial, synchronisation switch, start button and emergency stop.
+
+https://github.com/user-attachments/assets/437e1e28-f4b8-4278-8996-85c69269bbf6
+
 ## Run the Windows release
 
 Open `Windows/ConveyorStudio.exe` in the submitted release package. Keep the executable, its `ConveyorStudio_Data` folder and the accompanying DLLs together. Unity is not needed to run the application.
